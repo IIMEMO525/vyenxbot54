@@ -1,0 +1,26 @@
+{
+  "120363420083973825@g.us": {
+    "players": [
+      "962786444223@s.whatsapp.net",
+      "994407517286@s.whatsapp.net",
+      "212777091361@s.whatsapp.net",
+      "201123438821@s.whatsapp.net"
+    ],
+    "running": true,
+    "state": {
+      "running": true,
+      "players": [
+        "962786444223@s.whatsapp.net",
+        "994407517286@s.whatsapp.net",
+        "212777091361@s.whatsapp.net",
+        "201123438821@s.whatsapp.net"
+      ],
+      "currentIndex": 0,
+      "chambers": 6,
+      "liveBullets": 3,
+      "tried": 0,
+      "maxAttempts": 6,
+      "timestamp": 1763554390608
+    }
+  }
+}

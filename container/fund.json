@@ -1,0 +1,48 @@
+{
+  "gifts": {
+    "963931456604@s.whatsapp.net": {
+      "name": "MOHAMMAD",
+      "gifts": [
+        {
+          "gift": "🖕🏿 هدية ترحيب خاصة!",
+          "time": "٢٠‏/١١‏/٢٠٢٥، ٦:١٤:٣٤ م"
+        }
+      ],
+      "total": 1
+    },
+    "967782000796@s.whatsapp.net": {
+      "name": "𝐃𝐕𝐒 •𝗕𝗔𝗖𝗛𝗜𝗥𝗔",
+      "gifts": [
+        {
+          "gift": "👑 هدية ملكية",
+          "time": "٢٠‏/١١‏/٢٠٢٥، ٦:١٨:٠٠ م"
+        }
+      ],
+      "total": 1
+    },
+    "962786444223@s.whatsapp.net": {
+      "name": "zoldix",
+      "gifts": [
+        {
+          "gift": "🎁 هدية عادية",
+          "time": "٢٠‏/١١‏/٢٠٢٥، ٦:٢٣:٥٧ م"
+        },
+        {
+          "type": "💎",
+          "name": "5000 بلبيص",
+          "value": 5000,
+          "bonus": 5819,
+          "total": 10819,
+          "special": "✨ عبوص الماس: تضاعف رصيدك!",
+          "time": "٢٠‏/١١‏/٢٠٢٥، ٦:٣٦:٠٥ م"
+        }
+      ],
+      "total": 1,
+      "totalPoints": null,
+      "totalGifts": null,
+      "specialBonuses": null,
+      "lastBonus": "✨ عبوص الماس: تضاعف رصيدك!"
+    }
+  },
+  "lastGiftTime": 1763663765113
+}

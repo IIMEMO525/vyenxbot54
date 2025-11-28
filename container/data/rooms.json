@@ -1,0 +1,12 @@
+{
+  "rooms": {
+    "𝑆": {
+      "name": "𝑆",
+      "members": [],
+      "locked": false,
+      "password": null,
+      "description": "غرفة فارغة"
+    }
+  },
+  "userRoom": {}
+}

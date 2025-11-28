@@ -1,0 +1,332 @@
+{
+  "120363406116733155@g.us": [
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL32178472M",
+      "cover_i": 14814096,
+      "ebook_access": "borrowable",
+      "edition_count": 31,
+      "first_publish_year": 1967,
+      "has_fulltext": true,
+      "ia": [
+        "awladharetna0000nagu",
+        "diekinderunseres0000mahf",
+        "childrenofgebela0000mahf",
+        "childrenofgebela00mahf",
+        "childrenofalley00mahf",
+        "childrenofalley0000mahf",
+        "childrenofalley0000mafn",
+        "childrenofgebela0000mahf_b4e0"
+      ],
+      "ia_collection_s": "americanuniversity-ol;belmont-ol;binghamton-ol;dartmouthlibrary-ol;denverpubliclibrary-ol;gwulibraries-ol;hamiltonpubliclibrary-ol;inlibrary;internetarchivebooks;ithacacollege-ol;kalamazoocollege-ol;printdisabled;randolph-macon-college-ol;riceuniversity-ol;rochester-ol;the-claremont-colleges-ol;uni-ol;universityofcoloradoboulder-ol;universityofoklahoma-ol;wilsoncollege-ol;wrlc-ol",
+      "key": "/works/OL1599698W",
+      "language": [
+        "ger",
+        "ara",
+        "eng",
+        "fre"
+      ],
+      "lending_edition_s": "OL32178472M",
+      "lending_identifier_s": "awladharetna0000nagu",
+      "public_scan_b": false,
+      "title": "أولاد حارتنا"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL48104305M",
+      "cover_i": 14816592,
+      "ebook_access": "borrowable",
+      "edition_count": 37,
+      "first_publish_year": 1960,
+      "has_fulltext": true,
+      "ia": [
+        "entredospalacios0000mahf_i5h4",
+        "entredospalacios0000mahf",
+        "impassedesdeuxpa0000mahf",
+        "zwischendenpalas0000mahf",
+        "impassedesdeuxpa0000mahf_q9w6",
+        "palacewalk0000unse",
+        "palacewalk0000mahf",
+        "liang.palacewalk0001nagu",
+        "palacewalk00mahf_0",
+        "palacewalk00mahf",
+        "palacewalk008800",
+        "isbn_9780844672267",
+        "snj.palacewalkcairot0000nagu",
+        "palacewalk0000mahf_z6x6"
+      ],
+      "ia_collection_s": "JaiGyan;ServantsOfKnowledge-Print;americana;belmont-ol;binghamton-ol;cua-ol;dartmouthlibrary-ol;drakeuniversity-ol;framingham-ol;inlibrary;internetarchivebooks;ithacacollege-ol;johnshopkins-ol;kalamazoocollege-ol;marymount-ol;occidentalcollegelibrary-ol;phillipsacademy-preview;printdisabled;randolph-macon-college-ol;riceuniversity-ol;rochester-ol;salisburyfreelibrary-ol;the-claremont-colleges-ol;udc-ol;uni-ol;universityofarizona-ol;universityofcoloradoboulder-ol;universityofoklahoma-ol;universityofthewest-ol",
+      "key": "/works/OL1599742W",
+      "language": [
+        "spa",
+        "ger",
+        "heb",
+        "fre",
+        "ara",
+        "eng"
+      ],
+      "lending_edition_s": "OL37737073M",
+      "lending_identifier_s": "entredospalacios0000mahf_i5h4",
+      "public_scan_b": false,
+      "title": "بين القصرين"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL5458791M",
+      "cover_i": 14814058,
+      "ebook_access": "borrowable",
+      "edition_count": 59,
+      "first_publish_year": 1947,
+      "has_fulltext": true,
+      "ia": [
+        "diemidaqgasse0000mahf_a4s7",
+        "diemidaqgasse0000mahf",
+        "diemidaqgasse0000mahf_b2j4",
+        "midaqalley0000mahf",
+        "vicolodelmortaio0000mahf",
+        "midaqalley00mahf",
+        "midaqalleycairo0000naji",
+        "midaqalley0000mafn"
+      ],
+      "ia_collection_s": "americana;binghamton-ol;framingham-ol;gwulibraries-ol;inlibrary;internetarchivebooks;marygrovecollege;marymount-ol;printdisabled;udc-ol;universityofarizona-ol;universityofoklahoma-ol;worthingtonlibraries-ol;wrlc-ol",
+      "key": "/works/OL1599712W",
+      "language": [
+        "spa",
+        "ger",
+        "fre",
+        "heb",
+        "ita",
+        "ara",
+        "eng"
+      ],
+      "lending_edition_s": "OL40230969M",
+      "lending_identifier_s": "diemidaqgasse0000mahf_a4s7",
+      "public_scan_b": false,
+      "title": "زقاق المدق"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL47305409M",
+      "cover_i": 13769883,
+      "ebook_access": "printdisabled",
+      "edition_count": 31,
+      "first_publish_year": 1967,
+      "has_fulltext": true,
+      "ia": [
+        "miramar00mahf"
+      ],
+      "ia_collection_s": "internetarchivebooks;printdisabled",
+      "key": "/works/OL1599749W",
+      "language": [
+        "spa",
+        "heb",
+        "fre",
+        "ita",
+        "ara",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "ميرامار"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL47786593M",
+      "cover_i": 14814083,
+      "ebook_access": "borrowable",
+      "edition_count": 32,
+      "first_publish_year": 1957,
+      "has_fulltext": true,
+      "ia": [
+        "palaceofdesire0000mahf_m0g4",
+        "lepalaisdudesirr0000mahf",
+        "lepalaisdudesir0000mahf",
+        "palaceofdesire0000mahf",
+        "paleisvanverlang0000mahf",
+        "palaceofdesire00mah",
+        "palaceofdesire0000nagu",
+        "palaceofdesire00mahf",
+        "snj.palaceofdesire0000mahf_v6k9"
+      ],
+      "ia_collection_s": "JaiGyan;ServantsOfKnowledge-Print;americanuniversity-ol;binghamton-ol;dartmouthlibrary-ol;drakeuniversity-ol;framingham-ol;gwulibraries-ol;inlibrary;internetarchivebooks;ithacacollege-ol;johnshopkins-ol;kalamazoocollege-ol;occidentalcollegelibrary-ol;printdisabled;randolph-macon-college-ol;riceuniversity-ol;rochester-ol;salisburyfreelibrary-ol;spokanepubliclibrary-ol;stmaryscountylibrary;the-claremont-colleges-ol;uni-ol;universityofarizona-ol;universityofcoloradoboulder-ol;universityofoklahoma-ol;wilsoncollege-ol",
+      "key": "/works/OL1599738W",
+      "language": [
+        "dut",
+        "spa",
+        "ger",
+        "fre",
+        "ita",
+        "ara",
+        "eng"
+      ],
+      "lending_edition_s": "OL53753072M",
+      "lending_identifier_s": "palaceofdesire0000mahf_m0g4",
+      "public_scan_b": false,
+      "title": "قصر الشوق"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL1535040M",
+      "cover_i": 14812407,
+      "ebook_access": "borrowable",
+      "edition_count": 31,
+      "first_publish_year": 1962,
+      "has_fulltext": true,
+      "ia": [
+        "lejardindupasse0000mahf",
+        "utnr80zuckergche00nagi_0",
+        "desuikersteeg0000mahf",
+        "sugarstreet0000mahf_v7v3",
+        "sugarstreet0000mahf_b6f7",
+        "isbn_9782709607582",
+        "snj.sugarstreet0000mahf_a5m0",
+        "sugarstreettheca0000nagu",
+        "sugarstreet00mahf",
+        "sugarstreet0000mahf_t6z6",
+        "sugarstreet00mahf_0"
+      ],
+      "ia_collection_s": "JaiGyan;ServantsOfKnowledge-Print;americana;binghamton-ol;dartmouthlibrary-ol;drakeuniversity-ol;framingham-ol;georgetown-university-law-library-ol;inlibrary;internetarchivebooks;ithacacollege-ol;johnshopkins-ol;kalamazoocollege-ol;marymount-ol;occidentalcollegelibrary-ol;printdisabled;randolph-macon-college-ol;riceuniversity-ol;rochester-ol;salisburyfreelibrary-ol;stmaryscountylibrary;the-claremont-colleges-ol;udc-ol;uni-ol;universityofarizona-ol;universityofcoloradoboulder-ol;universityofoklahoma-ol",
+      "key": "/works/OL1599727W",
+      "language": [
+        "ita",
+        "spa",
+        "fre",
+        "eng",
+        "ara",
+        "ger",
+        "dut"
+      ],
+      "lending_edition_s": "OL8887718M",
+      "lending_identifier_s": "lejardindupasse0000mahf",
+      "public_scan_b": false,
+      "title": "السكرية"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL46527380M",
+      "cover_i": 13158539,
+      "ebook_access": "borrowable",
+      "edition_count": 27,
+      "first_publish_year": 1982,
+      "has_fulltext": true,
+      "ia": [
+        "lesmilleetunenui0000mahf",
+        "arabiannightsday00mahf",
+        "arabiannightsnig0000unse",
+        "arabiannightsday0000mahf"
+      ],
+      "ia_collection_s": "americana;americanuniversity-ol;binghamton-ol;dartmouthlibrary-ol;delawarecountydistrictlibrary;drakeuniversity-ol;gwulibraries-ol;inlibrary;internetarchivebooks;johnshopkins-ol;kalamazoocollege-ol;library_of_atlantis;openlibrary-d-ol;printdisabled;randolph-macon-college-ol;riceuniversity-ol;rochester-ol;trent_university;udc-ol;uni-ol;universityofarizona-ol;universityofcoloradoboulder-ol;universityofoklahoma-ol;wilsoncollege-ol",
+      "key": "/works/OL1599691W",
+      "language": [
+        "spa",
+        "eng",
+        "fre",
+        "ara"
+      ],
+      "lending_edition_s": "OL12600050M",
+      "lending_identifier_s": "lesmilleetunenui0000mahf",
+      "public_scan_b": false,
+      "title": "ليالي ألف ليلة"
+    },
+    {
+      "author_key": [
+        "OL173760A"
+      ],
+      "author_name": [
+        "نجيب محفوظ"
+      ],
+      "cover_edition_key": "OL53842326M",
+      "cover_i": 14816591,
+      "ebook_access": "printdisabled",
+      "edition_count": 21,
+      "first_publish_year": 1958,
+      "has_fulltext": true,
+      "ia": [
+        "beginningend00nagu",
+        "beginningend0027mahf"
+      ],
+      "ia_collection_s": "americana;binghamton-ol;dartmouthlibrary-ol;gwulibraries-ol;internetarchivebooks;kalamazoocollege-ol;marygrovecollege;printdisabled;randolph-macon-college-ol;rochester-ol;uni-ol;universityofcoloradoboulder-ol;universityofoklahoma-ol",
+      "key": "/works/OL1599748W",
+      "language": [
+        "ger",
+        "ara",
+        "spa",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "بداية ونهاية"
+    }
+  ],
+  "120363402473970819@g.us": [
+    {
+      "author_key": [
+        "OL15814710A"
+      ],
+      "author_name": [
+        "لاشين، حنان"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2016,
+      "has_fulltext": false,
+      "key": "/works/OL44035670W",
+      "language": [
+        "ara"
+      ],
+      "public_scan_b": false,
+      "title": "الهالة المقدسة"
+    },
+    {
+      "author_key": [
+        "OL15814710A"
+      ],
+      "author_name": [
+        "لاشين، حنان"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2015,
+      "has_fulltext": false,
+      "key": "/works/OL44201001W",
+      "language": [
+        "ara"
+      ],
+      "public_scan_b": false,
+      "title": "كوني صحابية"
+    }
+  ]
+}

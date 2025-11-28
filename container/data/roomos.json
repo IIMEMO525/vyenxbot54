@@ -1,0 +1,15 @@
+{
+  "rooms": {
+    "android1": {
+      "users": [
+        "962786444223@s.whatsapp.net"
+      ],
+      "apps": {
+        "TikTok": {
+          "installedAt": 1762613121895
+        }
+      },
+      "owner": "962786444223@s.whatsapp.net"
+    }
+  }
+}
